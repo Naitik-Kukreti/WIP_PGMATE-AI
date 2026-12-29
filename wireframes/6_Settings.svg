@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024" font-family="Arial, Helvetica, sans-serif">
+  <!-- Frame Background -->
+  <rect x="0" y="0" width="1440" height="1024" fill="#FFFFFF" stroke="#A3A3A3" stroke-width="2"/>
+
+  <!-- Screen Label Bar -->
+  <rect x="0" y="0" width="1440" height="36" fill="#E5E5E5"/>
+  <line x1="0" y1="36" x2="1440" y2="36" stroke="#A3A3A3" stroke-width="1"/>
+  <text x="24" y="23" font-size="13" font-weight="bold" fill="#404040">PGMate AI — Lo-Fi Wireframe 6/6: Settings &amp; Property Config (1440 x 1024)</text>
+  <text x="1416" y="23" font-size="12" fill="#737373" text-anchor="end">Settings Screen</text>
+
+  <!-- Navbar -->
+  <rect x="0" y="36" width="1440" height="72" fill="#F5F5F5"/>
+  <line x1="0" y1="108" x2="1440" y2="108" stroke="#A3A3A3" stroke-width="1.5"/>
+  <rect x="80" y="54" width="36" height="36" rx="6" fill="#404040"/>
+  <text x="98" y="77" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">PG</text>
+  <text x="128" y="78" font-size="20" font-weight="bold" fill="#262626">PGMate AI</text>
+  <text x="558" y="77" font-size="14" fill="#525252" text-anchor="middle">Home</text>
+  <text x="650" y="77" font-size="14" fill="#525252" text-anchor="middle">Dashboard</text>
+  <text x="748" y="77" font-size="14" fill="#525252" text-anchor="middle">Tenants</text>
+  <text x="836" y="77" font-size="14" fill="#525252" text-anchor="middle">Login</text>
+  <circle cx="1340" cy="72" r="18" fill="#D4D4D4" stroke="#404040" stroke-width="1.5"/>
+
+  <!-- Page Header -->
+  <text x="80" y="162" font-size="30" font-weight="bold" fill="#262626">Settings</text>
+  <text x="80" y="188" font-size="14" fill="#737373">Manage owner profile, PG property details, room rules, and AI notification preferences</text>
+
+  <!-- Left Settings Navigation -->
+  <rect x="80" y="220" width="280" height="310" rx="8" fill="#F5F5F5" stroke="#737373" stroke-width="1.5"/>
+  <rect x="96" y="240" width="248" height="44" rx="6" fill="#D4D4D4"/>
+  <text x="116" y="267" font-size="14" font-weight="bold" fill="#262626">Owner Profile</text>
+  <text x="116" y="320" font-size="14" fill="#525252">PG Property Info</text>
+  <line x1="96" y1="338" x2="344" y2="338" stroke="#E5E5E5"/>
+  <text x="116" y="370" font-size="14" fill="#525252">Rent &amp; Billing Rules</text>
+  <line x1="96" y1="388" x2="344" y2="388" stroke="#E5E5E5"/>
+  <text x="116" y="420" font-size="14" fill="#525252">Mess Schedule</text>
+  <line x1="96" y1="438" x2="344" y2="438" stroke="#E5E5E5"/>
+  <text x="116" y="470" font-size="14" fill="#525252">AI &amp; Notifications</text>
+
+  <!-- Right Panel 1: Profile Form -->
+  <rect x="396" y="220" width="964" height="270" rx="8" fill="#FFFFFF" stroke="#737373" stroke-width="1.5"/>
+  <text x="428" y="256" font-size="18" font-weight="bold" fill="#262626">Owner Profile</text>
+  <line x1="396" y1="274" x2="1360" y2="274" stroke="#E5E5E5"/>
+
+  <circle cx="468" cy="342" r="40" fill="#E5E5E5" stroke="#737373" stroke-width="1.5"/>
+  <text x="468" y="347" font-size="12" fill="#525252" text-anchor="middle">[ Photo ]</text>
+  <rect x="428" y="396" width="80" height="28" rx="4" fill="#F5F5F5" stroke="#737373"/>
+  <text x="468" y="414" font-size="11" fill="#404040" text-anchor="middle">Upload</text>
+
+  <text x="548" y="314" font-size="13" font-weight="bold" fill="#404040">Full Name</text>
+  <rect x="548" y="326" width="368" height="42" rx="6" fill="#FFFFFF" stroke="#737373"/>
+  <text x="564" y="352" font-size="13" fill="#737373">Owner Name Placeholder</text>
+
+  <text x="948" y="314" font-size="13" font-weight="bold" fill="#404040">Phone Number</text>
+  <rect x="948" y="326" width="376" height="42" rx="6" fill="#FFFFFF" stroke="#737373"/>
+  <text x="964" y="352" font-size="13" fill="#737373">+91 XXXXX XXXXX</text>
+
+  <text x="548" y="396" font-size="13" font-weight="bold" fill="#404040">Email Address</text>
+  <rect x="548" y="408" width="776" height="42" rx="6" fill="#FFFFFF" stroke="#737373"/>
+  <text x="564" y="434" font-size="13" fill="#737373">owner@pgmate-example.com</text>
+
+  <!-- Right Panel 2: Property Settings -->
+  <rect x="396" y="518" width="964" height="360" rx="8" fill="#FFFFFF" stroke="#737373" stroke-width="1.5"/>
+  <text x="428" y="554" font-size="18" font-weight="bold" fill="#262626">PG Property Settings</text>
+  <line x1="396" y1="572" x2="1360" y2="572" stroke="#E5E5E5"/>
+
+  <text x="428" y="610" font-size="13" font-weight="bold" fill="#404040">Property Name</text>
+  <rect x="428" y="622" width="440" height="42" rx="6" fill="#FFFFFF" stroke="#737373"/>
+  <text x="444" y="648" font-size="13" fill="#737373">PGMate Sunrise Residency</text>
+
+  <text x="900" y="610" font-size="13" font-weight="bold" fill="#404040">Total Rooms / Beds</text>
+  <rect x="900" y="622" width="424" height="42" rx="6" fill="#FFFFFF" stroke="#737373"/>
+  <text x="916" y="648" font-size="13" fill="#737373">16 Rooms / 32 Beds</text>
+
+  <text x="428" y="694" font-size="13" font-weight="bold" fill="#404040">Address</text>
+  <rect x="428" y="706" width="896" height="42" rx="6" fill="#FFFFFF" stroke="#737373"/>
+  <text x="444" y="732" font-size="13" fill="#737373">Street, Area, City, State — PIN</text>
+
+  <!-- Notification Toggles -->
+  <rect x="428" y="772" width="46" height="24" rx="12" fill="#404040"/>
+  <circle cx="461" cy="784" r="9" fill="#FFFFFF"/>
+  <text x="488" y="789" font-size="13" fill="#404040">Auto-triage Hindi/English complaints with AI</text>
+
+  <rect x="900" y="772" width="46" height="24" rx="12" fill="#D4D4D4" stroke="#737373"/>
+  <circle cx="913" cy="784" r="9" fill="#FFFFFF"/>
+  <text x="960" y="789" font-size="13" fill="#404040">Send rent due reminders automatically</text>
+
+  <!-- Save / Cancel Buttons -->
+  <rect x="1034" y="814" width="130" height="42" rx="6" fill="#FFFFFF" stroke="#737373"/>
+  <text x="1099" y="840" font-size="14" fill="#404040" text-anchor="middle">Cancel</text>
+  <rect x="1182" y="814" width="142" height="42" rx="6" fill="#404040"/>
+  <text x="1253" y="840" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Save Changes</text>
+
+  <!-- Footer -->
+  <rect x="0" y="924" width="1440" height="100" fill="#F5F5F5"/>
+  <line x1="0" y1="924" x2="1440" y2="924" stroke="#A3A3A3" stroke-width="1.5"/>
+  <text x="80" y="978" font-size="13" fill="#737373">&#169; 2026 PGMate AI — Footer Placeholder (Links + Social Icons)</text>
+</svg>

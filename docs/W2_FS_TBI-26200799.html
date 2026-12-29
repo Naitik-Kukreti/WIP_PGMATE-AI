@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>W2_FS_TBI-26200799 — PGMate AI Week 2 Submission</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      color: #1e293b;
+      background: #f8fafc;
+      margin: 0;
+      padding: 24px;
+      line-height: 1.5;
+    }
+    .page {
+      max-width: 900px;
+      margin: 0 auto 24px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 36px 40px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+    }
+    .doc-header {
+      border-bottom: 3px solid #1e3a8a;
+      padding-bottom: 14px;
+      margin-bottom: 24px;
+    }
+    .doc-header .meta {
+      font-size: 13px;
+      font-weight: 600;
+      color: #1e3a8a;
+      letter-spacing: 0.2px;
+    }
+    .doc-header h1 {
+      margin: 6px 0 4px;
+      font-size: 26px;
+      color: #0f172a;
+    }
+    .doc-header p {
+      margin: 0;
+      font-size: 13px;
+      color: #475569;
+    }
+    h2 {
+      font-size: 18px;
+      color: #0f172a;
+      border-left: 4px solid #4f46e5;
+      padding-left: 10px;
+      margin: 26px 0 12px;
+    }
+    h3 {
+      font-size: 14px;
+      color: #334155;
+      margin: 16px 0 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 18px;
+      font-size: 13px;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 9px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #1e3a8a;
+      color: #ffffff;
+      font-weight: 600;
+    }
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+    .link-box {
+      background: #eef2ff;
+      border: 1px solid #c7d2fe;
+      border-radius: 6px;
+      padding: 10px 14px;
+      font-size: 13px;
+      margin: 10px 0;
+      word-break: break-all;
+    }
+    .wireframe-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 12px;
+    }
+    .wireframe-card {
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 8px;
+      background: #f8fafc;
+    }
+    .wireframe-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border: 1px solid #e2e8f0;
+      background: #ffffff;
+    }
+    .wireframe-card figcaption {
+      font-size: 11px;
+      font-weight: 600;
+      color: #334155;
+      margin-top: 6px;
+      text-align: center;
+    }
+    .shot-placeholder {
+      border: 2px dashed #94a3b8;
+      border-radius: 8px;
+      background: #f8fafc;
+      padding: 48px 24px;
+      text-align: center;
+      color: #475569;
+      font-size: 13px;
+      margin: 14px 0;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .badge-met { background: #dcfce7; color: #166534; }
+    .badge-partly { background: #fef3c7; color: #92400e; }
+    .caption {
+      font-size: 12px;
+      color: #475569;
+      font-style: italic;
+      margin-top: 6px;
+    }
+    .todo {
+      color: #b45309;
+      font-weight: 600;
+    }
+    .page-break {
+      page-break-before: always;
+      break-before: page;
+    }
+    @media print {
+      body { background: #ffffff; padding: 0; }
+      .page {
+        border: none;
+        box-shadow: none;
+        margin: 0;
+        padding: 18px 24px;
+        max-width: none;
+      }
+      .no-print { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Page 1: Header, Progress Snapshot, Deliverable 1 Intro -->
+  <section class="page">
+    <div class="doc-header">
+      <div class="meta">Naitik Kukreti | TBI-26200799 | AI-Assisted Full Stack Web Development | Week 2 of 10 | 2026-12-29</div>
+      <h1>PGMate AI — Week 2 Submission</h1>
+      <p>Frontend Foundations: Lo-Fi Wireframes, Next.js + Tailwind CSS Skeleton, Git Commits &amp; Screenshots</p>
+    </div>
+
+    <h2>Progress Snapshot</h2>
+    <table>
+      <tbody>
+        <tr>
+          <th style="width: 28%;">Field</th>
+          <th>Details</th>
+        </tr>
+        <tr>
+          <td><strong>Planned This Week</strong></td>
+          <td>Create 6 lo-fi Figma wireframes for PGMate AI, bootstrap Next.js App Router with Tailwind CSS, build 4 reusable components (Navbar, Hero, Card, Footer), add 4 page routes, push 3+ conventional commits, and capture 3 app screenshots.</td>
+        </tr>
+        <tr>
+          <td><strong>Finished This Week</strong></td>
+          <td>All 6 greyscale lo-fi SVG wireframes created; Next.js 14 + Tailwind CSS v3 frontend skeleton built with Navbar, Hero, Card, and Footer components; 4 responsive routes (/, /dashboard, /tenants, /login) implemented.</td>
+        </tr>
+        <tr>
+          <td><strong>Hours Spent</strong></td>
+          <td><span class="todo">Insert your hours spent (e.g., 10 hours)</span></td>
+        </tr>
+        <tr>
+          <td><strong>Blockers</strong></td>
+          <td>None (update before exporting if any blocker came up).</td>
+        </tr>
+        <tr>
+          <td><strong>Plan for Week 3</strong></td>
+          <td>Build interactive client-side state and forms for tenant records and complaint submission. Add dedicated routes for the AI Complaint Manager and Settings screens. Connect initial API endpoints/mock backend responses for dashboard metrics, rent tracking, and complaint triage.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Deliverable 1: Figma Lo-Fi Wireframes (6 Screens)</h2>
+    <p>Strictly lo-fi greyscale wireframes (1440&times;1024) covering Home, Owner Dashboard, Tenants &amp; Room List, Role-Based Login/Signup, AI Complaint Manager (Hindi/English), and Settings.</p>
+    <div class="link-box">
+      <strong>Figma Public View-Only Link:</strong> <span class="todo">Paste your "Anyone with the link can view" Figma URL here</span>
+    </div>
+
+    <div class="wireframe-grid">
+      <figure class="wireframe-card">
+        <img src="../wireframes/1_Home.svg" alt="PGMate AI Home Wireframe" />
+        <figcaption>1. Home (Navbar, Hero, 3 Feature Cards, Footer)</figcaption>
+      </figure>
+      <figure class="wireframe-card">
+        <img src="../wireframes/2_Dashboard.svg" alt="PGMate AI Dashboard Wireframe" />
+        <figcaption>2. Owner Dashboard (KPIs, AI Summary, Rent &amp; Complaints)</figcaption>
+      </figure>
+      <figure class="wireframe-card">
+        <img src="../wireframes/3_Tenants_List.svg" alt="PGMate AI Tenants List Wireframe" />
+        <figcaption>3. Tenants &amp; Room Allocation Table</figcaption>
+      </figure>
+      <figure class="wireframe-card">
+        <img src="../wireframes/4_Login_Signup.svg" alt="PGMate AI Login Signup Wireframe" />
+        <figcaption>4. Role-Based Login / Signup (Owner, Tenant, Caretaker)</figcaption>
+      </figure>
+      <figure class="wireframe-card">
+        <img src="../wireframes/5_AI_Complaint_Manager.svg" alt="PGMate AI Complaint Manager Wireframe" />
+        <figcaption>5. AI Complaint Manager (Hindi/English Triage)</figcaption>
+      </figure>
+      <figure class="wireframe-card">
+        <img src="../wireframes/6_Settings.svg" alt="PGMate AI Settings Wireframe" />
+        <figcaption>6. Settings &amp; PG Property Configuration</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Page 2: Deliverable 2 & Deliverable 3 -->
+  <section class="page page-break">
+    <h2>Deliverable 2: Frontend Skeleton Running Locally (Next.js + Tailwind CSS)</h2>
+    <div class="link-box">
+      <strong>Public GitHub Repository:</strong>
+      <a href="https://github.com/Naitik-Kukreti/WIP_PGMATE-AI">https://github.com/Naitik-Kukreti/WIP_PGMATE-AI</a>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th>Implemented Files</th>
+          <th>Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Components (4)</strong></td>
+          <td><code>components/Navbar.jsx</code>, <code>Hero.jsx</code>, <code>Card.jsx</code>, <code>Footer.jsx</code></td>
+          <td>Responsive navbar with mobile drawer, Hero with CTA and preview card, reusable Card accepting title/description/image/action props, Footer with links &amp; social placeholders.</td>
+        </tr>
+        <tr>
+          <td><strong>App Router Routes (4)</strong></td>
+          <td><code>/</code>, <code>/dashboard</code>, <code>/tenants</code>, <code>/login</code></td>
+          <td>Home uses all 4 components (Card rendered 3&times; in grid). Dashboard, Tenants, and Login include Navbar, Footer, and structured placeholder content.</td>
+        </tr>
+        <tr>
+          <td><strong>Styling</strong></td>
+          <td><code>tailwind.config.js</code>, <code>postcss.config.mjs</code>, <code>app/globals.css</code></td>
+          <td>Tailwind CSS v3 utility classes with mobile-first responsive grids and overflow-x guards.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Deliverable 3: GitHub Commit History (Min. 3 Commits)</h2>
+    <div class="link-box">
+      <strong>Commits Page:</strong>
+      <a href="https://github.com/Naitik-Kukreti/WIP_PGMATE-AI/commits/main">https://github.com/Naitik-Kukreti/WIP_PGMATE-AI/commits/main</a>
+    </div>
+    <p>Conventional commits used:</p>
+    <ol>
+      <li><code>chore: bootstrap Next.js app with App Router and Tailwind CSS</code></li>
+      <li><code>feat: add Navbar, Hero, Card, and Footer components</code></li>
+      <li><code>feat: set up page routing with Dashboard, Tenants, and Login shells</code></li>
+    </ol>
+    <div class="shot-placeholder">
+      <strong>[ Replace with high-resolution screenshot of GitHub Commits page ]</strong><br />
+      Make sure all 3+ conventional commit messages and the repository name are clearly visible.
+    </div>
+  </section>
+
+  <!-- Page 3: Deliverable 4 Screenshot 1 -->
+  <section class="page page-break">
+    <h2>Deliverable 4: Screenshot Pack — 1 of 3</h2>
+    <h3>Home Page — Desktop View (1920&times;1080 or Full-Screen Browser)</h3>
+    <div class="shot-placeholder" style="padding: 160px 24px;">
+      <strong>[ Insert full-resolution Desktop Home screenshot here ]</strong><br />
+      URL: <code>http://localhost:3000/</code>
+    </div>
+    <p class="caption">Figure 1: PGMate AI Home page on desktop showing Navbar, Hero section, 3 reusable Card components in a grid, and Footer.</p>
+  </section>
+
+  <!-- Page 4: Deliverable 4 Screenshot 2 -->
+  <section class="page page-break">
+    <h2>Deliverable 4: Screenshot Pack — 2 of 3</h2>
+    <h3>Home Page — Mobile View (Chrome DevTools Device Toolbar)</h3>
+    <div class="shot-placeholder" style="padding: 160px 24px;">
+      <strong>[ Insert full-resolution Mobile Home screenshot here ]</strong><br />
+      Preset: iPhone or Pixel in Chrome DevTools — confirm no horizontal scroll and clean wrapping.
+    </div>
+    <p class="caption">Figure 2: PGMate AI Home page rendered in mobile viewport verifying responsive layout, stacked cards, and mobile menu toggle.</p>
+  </section>
+
+  <!-- Page 5: Deliverable 4 Screenshot 3 + Learning Check -->
+  <section class="page page-break">
+    <h2>Deliverable 4: Screenshot Pack — 3 of 3</h2>
+    <h3>Additional Page — Owner Dashboard (/dashboard)</h3>
+    <div class="shot-placeholder" style="padding: 120px 24px;">
+      <strong>[ Insert full-resolution /dashboard or /tenants screenshot here ]</strong><br />
+      URL: <code>http://localhost:3000/dashboard</code>
+    </div>
+    <p class="caption">Figure 3: PGMate AI Owner Dashboard placeholder route with Navbar, KPI cards, AI complaint preview, and Footer.</p>
+
+    <h2>Section 3: Learning Check</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 44%;">Learning Outcome</th>
+          <th style="width: 14%;">Status</th>
+          <th>Evidence in This PDF</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Create lo-fi wireframes in Figma for a multi-screen application</td>
+          <td><span class="badge badge-partly">Update: Met / Partly</span></td>
+          <td>Deliverable 1 (6 lo-fi greyscale screens + public Figma view-only link).</td>
+        </tr>
+        <tr>
+          <td>Bootstrap a React or Next.js project with Tailwind CSS configured correctly</td>
+          <td><span class="badge badge-met">Met</span></td>
+          <td>Deliverable 2 (Next.js 14 App Router + Tailwind CSS v3 config summary &amp; repo link).</td>
+        </tr>
+        <tr>
+          <td>Build reusable React components using props and basic composition</td>
+          <td><span class="badge badge-met">Met</span></td>
+          <td>Deliverable 2 &amp; Deliverable 4 Fig. 1 (Navbar, Hero, Card reused 3&times;, Footer).</td>
+        </tr>
+        <tr>
+          <td>Implement page routing with Next.js App Router or React Router</td>
+          <td><span class="badge badge-met">Met</span></td>
+          <td>Deliverable 2 &amp; Deliverable 4 Fig. 3 (4 routes: /, /dashboard, /tenants, /login).</td>
+        </tr>
+        <tr>
+          <td>Maintain clean Git history with descriptive commit messages</td>
+          <td><span class="badge badge-partly">Update: Met / Partly</span></td>
+          <td>Deliverable 3 (3 conventional commits visible in GitHub Commits screenshot).</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+</body>
+</html>
