@@ -1,6 +1,8 @@
-# PGMate AI — Week 2 Frontend Skeleton
+# PGMate AI
 
-AI-assisted PG & hostel management platform for owners, tenants, and caretakers.
+An AI-powered PG and hostel management platform.
+
+**One-line pitch:** PGMate AI helps PG owners manage tenants, rent, complaints, maintenance, and mess feedback through one intelligent web application.
 
 - **Intern:** Naitik Kukreti (`TBI-26200799`)
 - **Domain:** AI-Assisted Full Stack Web Development (FSD)
@@ -8,7 +10,27 @@ AI-assisted PG & hostel management platform for owners, tenants, and caretakers.
 - **Repository:** https://github.com/Naitik-Kukreti/WIP_PGMATE-AI
 - **Submission File:** `W2_FS_TBI-26200799.pdf` (due Sunday, January 3, 2027, 11:59 PM IST)
 
-## Folder Structure
+## 1. Problem Statement
+
+Many PG and hostel owners in India manage their operations through WhatsApp messages, notebooks, and spreadsheets. This creates problems:
+
+- Difficulty tracking rent payments.
+- Complaints getting lost in WhatsApp groups.
+- No organised maintenance tracking.
+- Difficulty managing tenant information.
+- No proper system for collecting mess feedback.
+
+PGMate AI brings everything into one platform.
+
+## 2. Five Core Features
+
+1. **Smart Tenant Management** — Manage tenant profiles, room allocation, check-in and check-out details.
+2. **Rent Management** — Track monthly rent, pending payments, payment history, and due dates.
+3. **AI Complaint Manager** — AI reads complaints in Hindi or English, categorises them, and assigns priority.
+4. **Mess Feedback System** — Students rate meals and submit feedback. Owners see ratings and common complaints.
+5. **AI Owner Dashboard** — Summarises pending complaints, rent collection, occupancy, and common tenant concerns.
+
+## 3. Folder Structure (Week 2 Frontend Skeleton)
 
 ```text
 WIP/
@@ -42,7 +64,7 @@ WIP/
 └── .eslintrc.json
 ```
 
-## Run Locally
+## 4. Run Locally
 
 Requires **Node.js (LTS v18/v20+)** and **npm**.
 
@@ -51,44 +73,22 @@ npm install
 npm run dev
 ```
 
+*(On Windows PowerShell where script execution is restricted, use `npm.cmd install` and `npm.cmd run dev`.)*
+
 Open `http://localhost:3000` in your browser and verify mobile responsiveness using Chrome DevTools device toolbar (iPhone / Pixel preset — no horizontal scroll, clean wrapping).
 
-## Production Build & Lint Check
+## 5. Production Build & Lint Check
 
 ```bash
 npm run lint
 npm run build
 ```
 
-## Recommended 3 Conventional Commits (Deliverable 3)
+## 6. Next Steps for Final Submission PDF
 
-Requires **Git** connected to `https://github.com/Naitik-Kukreti/WIP_PGMATE-AI`.
-
-```bash
-# Commit 1: Project bootstrap
-git init
-git branch -M main
-git remote add origin https://github.com/Naitik-Kukreti/WIP_PGMATE-AI.git
-git add package.json next.config.mjs jsconfig.json postcss.config.mjs tailwind.config.js .eslintrc.json .gitignore app/globals.css app/layout.jsx README.md
-git commit -m "chore: bootstrap Next.js app with App Router and Tailwind CSS"
-
-# Commit 2: Reusable UI components
-git add components/
-git commit -m "feat: add Navbar, Hero, Card, and Footer components"
-
-# Commit 3: App Router pages + wireframes
-git add app/page.jsx app/dashboard/ app/tenants/ app/login/ wireframes/ docs/
-git commit -m "feat: set up page routing with Dashboard, Tenants, and Login shells"
-
-git push -u origin main
-```
-
-## Next Steps for Final Submission PDF
-
-1. Import the 6 SVGs from `wireframes/` into Figma, set Share access to **"Anyone with the link can view"**, and copy the link.
-2. Run the app locally and capture the 3 required screenshots:
+1. Run the app locally and capture the 3 required screenshots:
    - Desktop Home (`1920×1080` or full-screen browser)
    - Mobile Home (Chrome DevTools iPhone/Pixel preset)
    - One other page (`/dashboard` or `/tenants`)
-3. Push the 3 conventional commits to GitHub and screenshot the **Commits** page.
-4. Open `docs/W2_FS_TBI-26200799.html`, fill in your hours spent, Figma public link, and screenshot images, then **Print → Save as PDF** as `W2_FS_TBI-26200799.pdf` (single PDF under 15 MB).
+2. Screenshot the GitHub **Commits** page showing your Week 2 commits.
+3. Open `docs/W2_FS_TBI-26200799.html`, add the screenshots, and **Print → Save as PDF** as `W2_FS_TBI-26200799.pdf` (single PDF under 15 MB).
